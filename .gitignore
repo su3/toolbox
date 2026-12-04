@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# App Store Connect CLI (asc) & local screenshot assets
+.asc/
+screenshots/
+*.p8
+
+# Environment & local overrides
+.env
+.env.*
+
+# Logs & temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editors
+.vscode/
+.idea/
